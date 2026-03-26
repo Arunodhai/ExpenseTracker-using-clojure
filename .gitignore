@@ -1,0 +1,9 @@
+.DS_Store
+.cpcache/
+.clj-kondo/
+.nrepl-port
+.shadow-cljs/
+
+supabase/.temp/
+
+data/users.edn
